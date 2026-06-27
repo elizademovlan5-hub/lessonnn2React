@@ -3,7 +3,6 @@ import Navbar from "./components/Navbar";
 import MovieCard from "./components/MovieCard";
 import MovieInfo from "./components/MovieInfo";
 import Feedback from "./components/Feedback";
-
 import img1 from "./images/1.jpg";
 import img2 from "./images/2.jpg";
 import img3 from "./images/3.jpg";
